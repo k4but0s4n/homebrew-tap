@@ -4,6 +4,7 @@ Homebrew casks for [Tunnels](https://github.com/k4but0s4n/tunnels), a macOS
 menu bar app that keeps SSH tunnels up without getting you banned.
 
 ```sh
+brew trust k4but0s4n/tap      # once: Homebrew asks you to trust taps that aren't its own
 brew install --cask k4but0s4n/tap/tunnels
 ```
 
